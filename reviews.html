@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="images/logo.png">
+  <title>Reviews | Jen's Print and Crafts</title>
+  <meta name="description"
+    content="Jen's Print and Crafts: printing, photo prints, rush IDs, stickers, button pins and custom crafts in Batobalani, Paracale.">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Nunito:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="top"><a class="brand" href="index.html"><img src="images/logo.png"
+        alt="Jen's Print and Crafts logo">Jen's Print and Crafts</a>
+    <input type="checkbox" id="menu-toggle" class="menu-toggle"
+      aria-label="Show or hide the menu"><label for="menu-toggle" class="menu-btn">Menu</label>
+    <nav id="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products/Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="reviews.html" aria-current="page">Reviews</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <h1>Reviews</h1>
+    <p class="lead">What our customers say about their orders.</p>
+    <div class="revgrid">
+      <section class="card sum" aria-label="Rating summary">
+        <div class="big">&ndash;</div>
+        <p>No reviews yet. Be the first!</p>
+      </section>
+      <div class="rev" id="rev-list">
+        <!-- To show a real review: copy this block, remove the comment marks, edit the text (ask the customer first).
+        <article><span class="star" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>Review text here.</p><div class="who"><span>Customer name</span><span class="pill">Product</span></div></article>
+        -->
+      </div>
+    </div>
+    <section class="card" style="margin-top:16px" aria-labelledby="rf">
+      <h2 id="rf">Leave a review</h2>
+      <p>Your review is sent to the shop first. Approved reviews are added to this page.</p>
+      <form action="https://formsubmit.co/jensprintandcrafts@gmail.com" method="post"><input
+          type="hidden" name="_subject" value="New review for Jen's Print and Crafts"><input
+          type="text" name="_honey" class="sr" tabindex="-1" autocomplete="off"
+          aria-hidden="true"><label for="rn">Your name (optional)</label><input id="rn" name="name"
+          autocomplete="name" maxlength="60"><label for="rp">Product you ordered</label><select
+          id="rp" name="product">
+          <option>Document Print</option>
+          <option>Photo Print</option>
+          <option>Xerox/Photocopy</option>
+          <option>Laminate</option>
+          <option>Scan</option>
+          <option>Rush ID</option>
+          <option>Instax Photo Inspired</option>
+          <option>Mini Photo Strip</option>
+          <option>Mini Photo Strip Keychain</option>
+          <option>Customized Stickers</option>
+          <option>Button Pins</option>
+          <option>Matchy Pins</option>
+        </select>
+        <fieldset>
+          <legend>Rating</legend>
+          <div class="stars-in"><label><input type="radio" name="rating" value="5" required>5
+              &#9733;</label><label><input type="radio" name="rating" value="4" required>4
+              &#9733;</label><label><input type="radio" name="rating" value="3" required>3
+              &#9733;</label><label><input type="radio" name="rating" value="2" required>2
+              &#9733;</label><label><input type="radio" name="rating" value="1" required>1
+              &#9733;</label></div>
+        </fieldset><label for="rt">Your review</label><textarea id="rt" name="text" required
+          minlength="5" maxlength="400" placeholder="How was your order?"></textarea>
+        <p><button class="btn" type="submit">Submit review</button></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 Jen's Print and Crafts</p>
+    <p><a href="#top">Back to top &uarr;</a></p>
+  </footer>
+</body>
+
+</html>
